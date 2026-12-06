@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-06T15:03:08.188Z",
+  "generatedAt": "2026-12-06T23:49:52.764Z",
   "matches": [
-    {
-      "date": "2026-12-06",
-      "timestamp": "2026-12-06T14:00:00Z",
-      "homeTeam": {
-        "name": "lazio",
-        "article": "la"
-      },
-      "awayTeamName": "Atalanta BC",
-      "competition": "Serie A"
-    },
     {
       "date": "2026-12-08",
       "timestamp": "2026-12-08T20:00:00Z",
@@ -49,6 +39,16 @@
         "article": "la"
       },
       "awayTeamName": "Frosinone Calcio",
+      "competition": "Serie A"
+    },
+    {
+      "date": "2027-01-06",
+      "timestamp": "2027-01-06T19:45:00Z",
+      "homeTeam": {
+        "name": "lazio",
+        "article": "la"
+      },
+      "awayTeamName": "FC Internazionale Milano",
       "competition": "Serie A"
     }
   ]
