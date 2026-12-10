@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:06:23.242Z",
+  "generatedAt": "2026-12-10T02:09:47.108Z",
   "matches": [
     {
       "date": "2026-12-13",
@@ -39,6 +39,16 @@
         "article": "la"
       },
       "awayTeamName": "FC Internazionale Milano",
+      "competition": "Serie A"
+    },
+    {
+      "date": "2027-01-09",
+      "timestamp": "2027-01-09T17:00:00Z",
+      "homeTeam": {
+        "name": "roma",
+        "article": "la"
+      },
+      "awayTeamName": "AC Milan",
       "competition": "Serie A"
     }
   ]
