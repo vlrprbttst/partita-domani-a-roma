@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-19T20:48:05.062Z",
+  "generatedAt": "2026-12-20T03:17:35.426Z",
   "matches": [
-    {
-      "date": "2026-12-19",
-      "timestamp": "2026-12-19T19:45:00Z",
-      "homeTeam": {
-        "name": "roma",
-        "article": "la"
-      },
-      "awayTeamName": "Juventus FC",
-      "competition": "Serie A"
-    },
     {
       "date": "2027-01-02",
       "timestamp": "2027-01-02T17:00:00Z",
