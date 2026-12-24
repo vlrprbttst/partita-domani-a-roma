@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:29:22.685Z",
+  "generatedAt": "2026-12-24T04:36:20.330Z",
   "matches": [
     {
       "date": "2027-01-02",
@@ -39,6 +39,16 @@
         "article": "la"
       },
       "awayTeamName": "Bologna FC 1909",
+      "competition": "Serie A"
+    },
+    {
+      "date": "2027-01-23",
+      "timestamp": "2027-01-23T19:45:00Z",
+      "homeTeam": {
+        "name": "roma",
+        "article": "la"
+      },
+      "awayTeamName": "Udinese Calcio",
       "competition": "Serie A"
     }
   ]
